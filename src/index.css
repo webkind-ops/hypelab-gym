@@ -1,0 +1,31 @@
+/* index.css - Replace your entire file with this */
+
+@import "tailwindcss";
+
+/* Custom font imports */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:ital,wght@0,700;0,900;1,900&display=swap');
+
+/* Custom utility classes */
+.no-scrollbar::-webkit-scrollbar { 
+  display: none; 
+}
+
+.no-scrollbar { 
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
+
+/* Font family utilities */
+.font-display {
+  font-family: 'Poppins', sans-serif;
+}
+
+.font-sans {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom selection color */
+::selection {
+  background-color: #FF4D8B;
+  color: white;
+}
